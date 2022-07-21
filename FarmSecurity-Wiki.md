@@ -1,8 +1,9 @@
 # 😃 팀원 및 역할<br>
 ## 1️⃣ 박창영
 📇 __직책__ <br>
-> ✔️ PM <br>
+> ✔️ Main PM <br>
 ✔️ TEAM-AI PL<br>
+✔️ TEAM-AI Sub PA<br>
 ✔️ 논문 주저자<br>
 
 📚 __프로젝트 수행 역할__ <br>
@@ -17,17 +18,18 @@
 
 ## 2️⃣ 임병찬
 📇 __직책__ <br>
-> ✔️ 프로젝트 총 부팀장<br>
-✔️ Front & Back End(이하 FE&BE) 팀장<br>
+> ✔️ Sub PM<br>
+✔️ TEAM-Front&Back End(이하 FE&BE) PL<br>
+✔️ TEAM-FE&BE Main PA<br>
 
 📚 __프로젝트 수행 역할__ <br>
-> ✔️ 전체 프로젝트 Sub 설계<br>
-✔️ 프로젝트 FE&BE 부분 Main 설계<br>
+> ✔️ 전체 프로젝트 Sub 기획 담당<br>
+✔️ TEAM-FE&BE 부분 Main 기획 담당<br>
 
 ## 3️⃣ 권동원
 📇 __직책__ <br>
 > ✔️ 문서 관리<br>
-✔️ FE&BE 팀원<br>
+✔️ TEAM-FE&BE Sub PA<br>
 
 📚 __프로젝트 수행 역할__ <br>
 &&& 작성 필요 &&&
@@ -35,7 +37,7 @@
 ## 4️⃣ 황종환
 📇 __직책__ <br>
 > ✔️ 총무<br>
-✔️ FE&BE 팀원<br>
+✔️ TEAM-FE&BE Sub PA<br>
 
 📚 __프로젝트 수행 역할__ <br>
 &&& 작성 필요 &&&
@@ -43,7 +45,7 @@
 ## 5️⃣ 조 은
 📇 __직책__ <br>
 > ✔️ Github 관리<br>
-✔️ AI 팀원<br>
+✔️ TEAM-AI Main PA<br>
 
 📚 __프로젝트 수행 역할__ <br>
 > ✔️ 프로젝트 초기 Yolo 관련 조사 및 교육 담당<br>
@@ -53,7 +55,7 @@
 ## 6️⃣ 진민주<br>
 📇 __직책__ <br>
 > ✔️ 서기<br>
-✔️ AI 팀원<br>
+✔️ TEAM-AI Sub PA<br>
 
 📚 __프로젝트 수행 역할__ <br>
 > ✔️ 이미지 Dataset 수집 & 위치값 추출 Main 담당<br>
