@@ -1,13 +1,13 @@
 # 😃 팀원 및 역할<br>
 ## 1️⃣ 박창영
 📇 __직책__ <br>
-> ✔️ 프로젝트 총 팀장<br>
-✔️AI 팀장<br>
+> ✔️ PM <br>
+✔️ TEAM-AI PL<br>
 ✔️ 논문 주저자<br>
 
 📚 __프로젝트 수행 역할__ <br>
-> ✔️ 전체 프로젝트 Main 설계<br>
-✔️ 프로젝트 AI 부분 Main 설계<br>
+> ✔️ 전체 프로젝트 Main 기획 담당<br>
+✔️ AI 부분 Main 기획 담당<br>
 ✔️ 이미지 Dataset 수집 & 위치값 추출 Sub 담당<br>
 ✔️ 영상 Dataset 수집<br>
 ✔️ Yolo 관련 파일 통합 및 정리 담당<br>
@@ -61,8 +61,8 @@
 
 # 🌾 수확
 ## 👽 AI 팀
-🔥 __Yolo 기초 지식 학습__ <br>
-🔥 __IoU / mAP / Iteration 등 AI 기본 개념 이해__ <br>
+🔥 [__Darknet을 활용한 Yolo 학습__](https://velog.io/@irish/Yolov4%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EA%B0%9D%EC%B2%B4-%ED%83%90%EC%A7%80-%EA%B5%AC%ED%98%84) <br>
+🔥 [__IoU / Precision & Recall / AP 등 AI 기본 개념 이해__](https://www.waytoliah.com/1491) <br>
 🔥 __AI 논문 해석 능력__ <br>
 🔥 __이미지 수 / 반복 횟수 / 환경에 따른 인식률 비교 능력__ <br>
 🔥 __낮은 인식률 향상 위한 대응 방안 모색 및 처리 능력__ <br>
