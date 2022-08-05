@@ -69,6 +69,9 @@
 🔥 __AI 논문 해석 능력__ <br>
 🔥 __이미지 수 / 반복 횟수 / 환경에 따른 인식률 비교 능력__ <br>
 🔥 __낮은 인식률 향상 위한 대응 방안 모색 및 처리 능력__ <br>
+🔥 [__Python Data를 (Json 타입 변환 / 서버에 송신)하는 방법__](https://velog.io/@irish/Python-Data%EB%A5%BC-Json-%ED%83%80%EC%9E%85%EC%9C%BC%EB%A1%9C-%EB%B3%80%ED%99%98-%ED%9B%84-%EC%84%9C%EB%B2%84%EC%97%90-%EB%B3%B4%EB%82%B4%EC%A3%BC%EA%B8%B0) <br>
+🔥 [__서버 활용한 Data 송수신 확인하는 방법__](https://velog.io/@irish/Maria-DB-%EC%84%A4%EC%B9%98-%ED%9B%84-%EA%B3%84%EC%A0%95-%EC%83%9D%EC%84%B1-%EB%B0%8F-%EA%B6%8C%ED%95%9C-%ED%95%A0%EB%8B%B9-with-Python) <br>
+🔥 [__GCP 활용하여 공개 URL 생성하는 방법__](https://velog.io/@irish/Google-Cloud-Platform%EC%9C%BC%EB%A1%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EA%B3%B5%EA%B0%9C-URL-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0-with-Python) <br>
 
 ## 📱 FE&BE 팀
 👀 __안드로이드 프로그래밍을 활용한 모바일 FE 기초 학습__ <br>
