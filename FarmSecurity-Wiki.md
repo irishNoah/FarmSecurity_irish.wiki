@@ -7,15 +7,13 @@
 ✔️ 논문 주저자<br>
 
 📚 __프로젝트 수행 역할__ <br>
-> ✔️ 전체 프로젝트 Main 기획 담당 <br>
-✔️ AI 부분 Main 기획 담당 <br>
-✔️ 이미지 Dataset 수집 & 위치값 추출 Sub 담당 <br>
-✔️ 영상 Dataset 수집 & Train(예정) & Test(예정) & 자료 정리(예정) 담당 <br>
-✔️ Yolo 관련 파일 통합 및 정리 담당 <br>
+> ✔️ 전체 프로젝트 Main 기획<br>
+✔️ AI Main 기획<br>
+✔️ 이미지 Dataset 수집 & 위치값 추출<br>
+✔️ Yolo 관련 파일 통합 및 정리<br>
 ✔️ Github README.md & Wiki 작성 <br>
 ✔️ Velog 블로그 작성 <br>
-✔️ FE&BE 팀과 연동 진행 <br>
-✔️ Maria DB 활용 Python Data 송수신 확인 <br>
+✔️ FE&BE 팀과 연동 진행<br>
 ✔️ GCP 활용 이미지 공개 URL 생성 <br>
 
 ## 2️⃣ 임병찬
