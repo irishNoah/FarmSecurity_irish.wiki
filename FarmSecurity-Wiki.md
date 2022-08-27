@@ -23,8 +23,18 @@
 ✔️ TEAM-FE&BE Main PA<br>
 
 📚 __프로젝트 수행 역할__ <br>
-> ✔️ 전체 프로젝트 Sub 기획 담당<br>
-✔️ TEAM-FE&BE 부분 Main 기획 담당<br>
+> ✔️ 전체 프로젝트 Sub 기획<br>
+✔️ TEAM-FE&BE 부분 Main 기획<br>
+✔️ 전체 프로젝트 Sub 기획<br>
+✔️ FE&BE 부분 Main 기획<br>
+✔️ SpringBoot REST API 서버 구축<br>
+✔️ SpringBoot REST API 서버 & AWS RDS Maria DB 연동<br>
+✔️ SpringBoot REST API 서버 AWS EC2 인스턴스 배포<br>
+✔️ SpringBoot 스케줄러를 이용한 데이터 자동 삭제 구현<br>
+✔️ Android Studio & SpringBoot를 통한 파이어베이스 푸쉬 알림 구현<br>
+✔️ Android Studio & REST API 서버 연동<br>
+✔️ Android Studio UI 디자인<br>
+✔️ Android Studio 기능 부분 개발 보조<br>
 
 ## 3️⃣ 권동원
 📇 __직책__ <br>
@@ -33,7 +43,10 @@
 ✔️ TEAM-Raspberry Sub PL & PA<br>
 
 📚 __프로젝트 수행 역할__ <br>
-✔️ 라즈베리파이 구동 작업 진행 및 라즈베리파이-AI 모듈-서버 간 통신 연결 담당<br>
+> ✔️ Android Studio 로그 기록 개발<br>
+✔️ Android Studio UI 디자인 보조<br>
+✔️ 라즈베리파이 관련 공부 자료 조사 및 정리<br>
+✔️ 라즈베리파이 구동 작업 진행 및 라즈베리파이-AI 모듈-서버 간 통신 연결<br>
 
 ## 4️⃣ 황종환
 📇 __직책__ <br>
@@ -41,12 +54,17 @@
 ✔️ TEAM-FE&BE Sub PA<br>
 
 📚 __프로젝트 수행 역할__ <br>
-&&& 작성 필요 &&&
+> ✔️ Android Studio 기능 부분 개발<br>
+✔️ Android Studio & REST API 서버 연동<br>
+✔️ Android Studio & 파이어베이스 연동<br>
+✔️ Android Studio & SpringBoot를 통한 파이어베이스 푸쉬 알림 구현<br>
+✔️ SpringBoot REST API 서버 구축 보조<br>
+✔️ Springboot 스케줄러를 이용한 데이터 자동 삭제 구현<br>
 
 ## 5️⃣ 조 은
 📇 __직책__ <br>
-> ✔️ Github 관리<br>
-✔️ TEAM-AI Main PA<br>
+> ✔️ Github 생성<br>
+✔️ TEAM-AI Sub PA<br>
 ✔️ TEAM-Raspberry Main PL & PA<br>
 
 📚 __프로젝트 수행 역할__ <br>
@@ -58,7 +76,8 @@
 ## 6️⃣ 진민주<br>
 📇 __직책__ <br>
 > ✔️ 서기<br>
-✔️ TEAM-AI Sub PA<br>
+✔️ Github 이슈 생성 및 관리
+✔️ TEAM-AI Main PA<br>
 
 📚 __프로젝트 수행 역할__ <br>
 > ✔️ 이미지 Dataset 수집 & 위치값 추출 Main 담당<br>
