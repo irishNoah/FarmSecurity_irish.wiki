@@ -12,7 +12,7 @@
 ✔️ 이미지 Dataset 수집 & 위치값 추출<br>
 ✔️ Yolo 관련 파일 통합 및 정리<br>
 ✔️ Github README.md & Wiki 작성 <br>
-✔️ Velog 블로그 작성 <br>
+✔️ TEAM-AI 관련 Velog 블로그 작성 <br>
 ✔️ FE&BE 팀과 연동 진행<br>
 ✔️ GCP 활용 이미지 공개 URL 생성 <br>
 ✔️ 정확성 개선 기법 - sobel 실험 진행 <br>
@@ -26,8 +26,6 @@
 📚 __프로젝트 수행 역할__ <br>
 > ✔️ 전체 프로젝트 Sub 기획<br>
 ✔️ TEAM-FE&BE 부분 Main 기획<br>
-✔️ 전체 프로젝트 Sub 기획<br>
-✔️ FE&BE 부분 Main 기획<br>
 ✔️ SpringBoot REST API 서버 구축<br>
 ✔️ SpringBoot REST API 서버 & AWS RDS Maria DB 연동<br>
 ✔️ SpringBoot REST API 서버 AWS EC2 인스턴스 배포<br>
@@ -81,6 +79,7 @@
 ✔️ Github 이슈 생성 및 관리<br>
 ✔️ Jira 관리<br>
 ✔️ TEAM-AI Main PA<br>
+✔️ TEAM-AI Sub PL<br>
 
 📚 __프로젝트 수행 역할__ <br>
 > ✔️ 이미지 Dataset 수집 & 위치값 추출 Main 담당<br>
